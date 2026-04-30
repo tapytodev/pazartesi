@@ -1,0 +1,217 @@
+{
+  "nav": {
+    "logo": "Pazartesi Postası",
+    "links": [
+      {
+        "label": "Sayılar",
+        "href": "#sayilar"
+      },
+      {
+        "label": "Avantajlar",
+        "href": "#avantajlar"
+      },
+      {
+        "label": "Hakkında",
+        "href": "#hakkinda"
+      }
+    ],
+    "cta": {
+      "label": "Abone Ol",
+      "href": "#abone"
+    }
+  },
+  "hero": {
+    "title": "Pazartesi sabahları biraz daha akıllı uyan.",
+    "description": "Türkiye’den 8.342 kurucu, ürün insanı ve serbest çalışanın okuduğu haftalık bülten. Her pazartesi 07:00’de — beş dakikada bitiyor, tüm hafta yetiyor.",
+    "stat": {
+      "title": "8.342 kurucu, ürün ekibi ve serbest çalışan her pazartesi sabahı bizimle başlıyor.",
+      "meta": "%52 ortalama açılma oranı · Reklamsız"
+    },
+    "feature": {
+      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1400&q=80",
+      "alt": "Bir kafede dizüstü bilgisayarla çalışan üç kişi",
+      "caption": "Türkiye’nin yeni nesil iş yapanlarına; sade, dürüst ve fazlasıyla okunaklı bir bülten."
+    },
+    "form": {
+      "label": "Bültene abone ol",
+      "placeholder": "E-posta adresin",
+      "button": "Ücretsiz Abone Ol",
+      "note": "Spam yok. Tek tıkla abonelikten çık."
+    }
+  },
+  "issues": {
+    "eyebrow": "Son Sayılar",
+    "title": "Haftalık olarak masana düşen kısa, derin yazılar.",
+    "items": [
+      {
+        "category": "Yapay Zekâ",
+        "title": "GPT yerine küçük modeller: 2026’nın sessiz devrimi",
+        "excerpt": "Büyük modeller manşetleri yazıyor; ama gerçek üretim ekipleri 8B parametrelik modellerle ölçek alıyor. İşte nedenleri.",
+        "readTime": "7 dk okuma",
+        "issue": "Sayı #142"
+      },
+      {
+        "category": "Ürün",
+        "title": "Onboarding’i 38 saniyeye düşürdük: kart kart kararlar",
+        "excerpt": "Beş ekran, üç buton ve bir karar — yeni kullanıcıyı ürünün “aha”sına götüren minimum yol haritası.",
+        "readTime": "6 dk okuma",
+        "issue": "Sayı #141"
+      },
+      {
+        "category": "Para",
+        "title": "Serbest çalışan için Türkiye’de 2026 vergi oyun planı",
+        "excerpt": "Şahıs şirketi, limited, gelir vergisi dilimleri ve dolar bazında fiyat tutmanın matematiği — sade örneklerle.",
+        "readTime": "9 dk okuma",
+        "issue": "Sayı #140"
+      },
+      {
+        "category": "Kariyer",
+        "title": "İstifa etmeden önce sorman gereken 6 soru",
+        "excerpt": "Maaş zammı mı, yeni ekip mi, kendi yolun mu? Karar matrisi ile duygu değil veri ile karar ver.",
+        "readTime": "5 dk okuma",
+        "issue": "Sayı #139"
+      },
+      {
+        "category": "Pazarlama",
+        "title": "LinkedIn’de Türkçe içerik niye yine patlıyor?",
+        "excerpt": "2025 sonunda algoritma değişti, kazanan tarafın 7 ortak alışkanlığı ve denenmiş başlık şablonları içeride.",
+        "readTime": "8 dk okuma",
+        "issue": "Sayı #138"
+      },
+      {
+        "category": "Üretkenlik",
+        "title": "Takvim değil, enerji yönet: bir günü 3’e böl",
+        "excerpt": "Saat dilimi yerine enerji dilimi düşünmenin kurucu, yazılımcı ve ebeveyn versiyonları — hepsi içeride.",
+        "readTime": "6 dk okuma",
+        "issue": "Sayı #137"
+      }
+    ]
+  },
+  "benefits": {
+    "eyebrow": "Neden Pazartesi Postası?",
+    "title": "Beslenmen gereken yerden besleniyorsun.",
+    "description": "Reklamsız, gizli linksiz, “bunu okumalısın” baskısı olmayan bir bülten. Üç şey vaat ediyoruz, üçü de hafta hafta tutuyor.",
+    "items": [
+      {
+        "icon": "Coffee",
+        "title": "5 dakikada biten format",
+        "body": "Bir filtre kahve süresi. Dağılmadan oku, kapat, haftana dön."
+      },
+      {
+        "icon": "Compass",
+        "title": "Türkiye’den bakış",
+        "body": "Vergi, ekip, döviz, kültür — Türkiye’de iş yapan birinin gerçekten okuyacağı örnekler."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Her sayıda bir araç",
+        "body": "Şablon, prompt, hesaplama tablosu ya da kontrol listesi — uygulayabileceğin bir şey."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Reklam yok",
+        "body": "Spotlight veya “bu yazıyı şu marka getirdi” yok. Editör seçimi, açık fikir."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Hakkında",
+    "title": "Bültenin arkasındaki masa.",
+    "paragraphs": [
+      "Pazartesi Postası, 2024 sonunda İstanbul’da, üç kurucu arkadaşın “okuyacak doğru düzgün Türkçe bir şey yok” mırıldanmasıyla başladı. Bugün haftada bir kez yayımlanıyor, sadece okurların desteğiyle ayakta.",
+      "Yazılarımızda ürün geliştirme, küçük ekiplerle büyümek, Türkiye’de iş yapma pratiği ve değişen yapay zekâ ekonomisi var. Manşet kovalamıyoruz, kullanışlı olanı yazıyoruz."
+    ],
+    "stats": [
+      {
+        "value": "142",
+        "label": "Sayı"
+      },
+      {
+        "value": "8.342",
+        "label": "Aktif abone"
+      },
+      {
+        "value": "%52",
+        "label": "Açılma oranı"
+      },
+      {
+        "value": "0₺",
+        "label": "Reklam geliri"
+      }
+    ],
+    "portrait": {
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900&q=80",
+      "alt": "Editör masasında defter ve kahve"
+    }
+  },
+  "cta": {
+    "eyebrow": "Pazartesi 07:00",
+    "title": "Haftana sade ve düşünülmüş bir başlangıç ver.",
+    "description": "E-posta adresini bırak, ilk sayı bir saat içinde, sonrakiler her pazartesi sabah gelsin. İstediğin zaman tek tıkla çıkarsın.",
+    "placeholder": "isim@sirket.com",
+    "button": "Ücretsiz abone ol",
+    "note": "8.342 okur · Spam yok · İstediğin zaman çık",
+    "highlights": [
+      "Editör seçimi yazılar",
+      "Her sayıda bir uygulanabilir araç",
+      "Reklamsız, sponsorsuz"
+    ]
+  },
+  "footer": {
+    "brand": "Pazartesi Postası",
+    "tagline": "Türkiye’den haftalık iş ve fikir bülteni.",
+    "columns": [
+      {
+        "title": "Bülten",
+        "links": [
+          {
+            "label": "Son sayı",
+            "href": "#sayilar"
+          },
+          {
+            "label": "Arşiv",
+            "href": "#sayilar"
+          },
+          {
+            "label": "Konular",
+            "href": "#avantajlar"
+          }
+        ]
+      },
+      {
+        "title": "Kurum",
+        "links": [
+          {
+            "label": "Hakkında",
+            "href": "#hakkinda"
+          },
+          {
+            "label": "İletişim",
+            "href": "mailto:merhaba@pazartesipostasi.com"
+          },
+          {
+            "label": "Gizlilik",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Takip",
+        "links": [
+          {
+            "label": "LinkedIn",
+            "href": "#"
+          },
+          {
+            "label": "X / Twitter",
+            "href": "#"
+          },
+          {
+            "label": "RSS",
+            "href": "#"
+          }
+        ]
+      }
+    ]
+  }
+}
